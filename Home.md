@@ -1,12 +1,12 @@
 Welcome to the 编程小分队 wiki!
 ***
-* 李铠悦
+* Product Owner：李铠悦
 * qq：
 * mail：
 ***
 
 ***
-* 吴璧钦
+* Scrum Master：吴璧钦
 * qq：
 * email：
 ***
