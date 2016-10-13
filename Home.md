@@ -7,8 +7,8 @@ Welcome to the 编程小分队 wiki!
 
 ***
 * Scrum Master：吴璧钦
-* qq：
-* email：
+* qq：1282656881
+* email：1282656881@qq.com
 
 
 ***
