@@ -41,4 +41,4 @@ sprint planning
 
 ***
 sprint planning
-做消息传输，发送接收文件。。。。。
+改写登录页面，屏幕监控。
