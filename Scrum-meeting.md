@@ -1,44 +1,4 @@
-### 九月15日
+[Scrum meeting1.0](https://sz-btfs-v2-yun-ftn.weiyun.com/ftn_handler/7083a2239d523d09dd1d0d20ddb313f052a0172c42755951e1bb38a0648d29c0566d2df433c0b44a17ba51231bfb6e0685861501a52b0f60df2252a2d38f4e91/Scrum%20meeting1.0.doc?fname=Scrum%20meeting1.0.doc&from=30013&version=2.0.0.2&uin=465594616)
 
 ***
-叶家鑫，
-
-* 下周做什么：连接数据库java代码，对数据库的操作
-
-***
-李铠悦
-
-* 下周做什么：主页面
-
-
-***
-吴璧钦
-
-* 下周做什么：改成JAVA版页面
-
-
-***
-sprint planning
-设计product blocklog、框架图、层次图、设计wiki、、、、
-### 九月29日
-***
-叶家鑫
-* 上周做了什么：连接数据库java代码，对数据库的操作
-* 下周做什么：
-* 有什么不足：代码与队友的连接不起来，Java基础比较弱
-
-***
-李铠悦
-* 上周做了什么：主页面
-* 下周做什么：改成JAVA版页面
-* 有什么不足
-
-***
-吴璧钦
-* 上周做了什么：登录页面
-* 下周做什么：改成JAVA版页面
-* 有什么不足
-
-***
-sprint planning
-改写登录页面，屏幕监控。
+[Scrum meeting2.0](https://sz-btfs-v2-yun-ftn.weiyun.com/ftn_handler/42f01dc8e3ff213411733ad5eae7779f14150842aac67b1b1a016f135c93e0f29c127dc84b80da0c1c7144193e70d85601e63a9df34f0a919e249561aff5e077/Scrum%20meeting2.0.doc?fname=Scrum%20meeting2.0.doc&from=30013&version=2.0.0.2&uin=465594616)
