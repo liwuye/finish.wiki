@@ -1,8 +1,8 @@
 Welcome to the 编程小分队 wiki!
 ***
 * Product Owner：李铠悦
-* qq：
-* mail：
+* qq：895357730
+* mail：895357730@qq.com
 
 
 ***
