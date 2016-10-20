@@ -3,11 +3,11 @@
    <th colspan=5>Product backlog</th>
 </tr>
 <tr>
-   <td>ID</td>
-   <td>用户端</td>
-   <td>功能</td>
-   <td>HowToD</td>
-   <td>优先级</td>
+   <td><B>ID</td>
+   <td><B>用户端</td>
+   <td><B>功能</td>
+   <td><B>HowToD</td>
+   <td><B>优先级</td>
 </tr>
 <tr>
    <td>1</td>
@@ -24,30 +24,73 @@
    <td>A</td>
 </tr>
 <tr>
-   <td>ID</td>
-   <td>用户端</td>
-   <td>功能</td>
-   <td>HowToD</td>
-   <td>优先级</td>
+   <td>3</td>
+   <td>教师端</td>
+   <td>文件传输</td>
+   <td>服务端上传本地文件到指定客户端的指定本地路径</td>
+   <td>B</td>
 </tr>
 <tr>
-   <td>ID</td>
-   <td>用户端</td>
-   <td>功能</td>
-   <td>HowToD</td>
-   <td>优先级</td>
+   <td>4</td>
+   <td>教师端</td>
+   <td>接收文件</td>
+   <td>服务端接收客户端通过文件传输上传的文件</td>
+   <td>B</td>
 </tr>
 <tr>
-   <td>ID</td>
-   <td>用户端</td>
-   <td>功能</td>
-   <td>HowToD</td>
-   <td>优先级</td>
+   <td>5</td>
+   <td>教师端</td>
+   <td>服务端广播</td>
+   <td>点击广播按钮让所有客户端显示服务端的桌面情况</td>
+   <td>B</td>
 </tr>
 <tr>
-   <td>ID</td>
-   <td>用户端</td>
-   <td>功能</td>
-   <td>HowToD</td>
-   <td>优先级</td>
+   <td>6</td>
+   <td>教师端</td>
+   <td>客户端广播</td>
+   <td>选中某客户端后单击可让其他客户端显示其桌面情况</td>
+   <td>B</td>
 </tr>
+<tr>
+   <td>7</td>
+   <td>教师端</td>
+   <td>黑屏与解除黑屏</td>
+   <td>通过按钮服务端可让客户端屏幕达到黑屏效果</td>
+   <td>B</td>
+</tr>
+<tr>
+   <td>8</td>
+   <td>教师端</td>
+   <td>远程开机与关机</td>
+   <td>通过该按钮服务端可远程开关机某客户端</td>
+   <td>B</td>
+</tr>
+<tr>
+   <td>9</td>
+   <td>教师端</td>
+   <td>教师客户端设置</td>
+   <td>点击设置可查看并修改服务端相关设置</td>
+   <td>C</td>
+</tr>
+<tr>|10| 学生端 |    消息发送       |服务端同意客户端的请求后可以发送消息         |A|
+   <td>10</td>
+   <td>学生端</td>
+   <td>消息发送</td>
+   <td>服务端同意客户端的请求后可以发送消息</td>
+   <td>A</td>
+</tr>
+<tr>
+   <td>11</td>
+   <td>学生端</td>
+   <td>学生举手提问</td>
+   <td>客户端点击该按钮向服务端发送提问请求</td>
+   <td>B</td>
+</tr>
+<tr>
+   <td>12</td>
+   <td>学生端</td>
+   <td>文件传输</td>
+   <td>客户端上传本地文件到服务端</td>
+   <td>B</td>
+</tr>
+</table>
