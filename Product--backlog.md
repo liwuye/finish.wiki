@@ -3,11 +3,11 @@
    <th colspan=5>Product backlog</th>
 </tr>
 <tr>
-   <td><B>ID</td>
-   <td><B>用户端</td>
-   <td><B>功能</td>
-   <td><B>HowToD</td>
-   <td><B>优先级</td>
+   <td><B>ID</B></td>
+   <td><B>用户端</B></td>
+   <td><B>功能</B></td>
+   <td><B>HowToD</B></td>
+   <td><B>优先级</B></td>
 </tr>
 <tr>
    <td>1</td>
