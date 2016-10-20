@@ -3,7 +3,7 @@
    <th colspan=5>Product backlog</th>
 </tr>
 <tr>
-   <td>ID   </td>
+   <td>ID</td>
    <td>用户端</td>
    <td>功能</td>
    <td>HowToD</td>
@@ -20,7 +20,7 @@
    <td>2</td>
    <td>教师端 </td>
    <td>消息传输</td>
-   <td>服务端输入消息后点击发送，发送到客户端，客户端同样可<br>以发消息到服务端，但不能选择服务端</td>
+   <td>服务端输入消息后点击发送，发送到客户端，客<br>户端同样可以发消息到服务端，但不能选择服务端</td>
    <td>A</td>
 </tr>
 <tr>
