@@ -28,7 +28,7 @@
 * Task2:
 <br> Developer:叶家鑫
 <br> Time:2hours
-* Task3：吴璧钦
+* Task3：
 <br> Developer:吴璧钦
 <br> Time:30minutes
 * Task4:
