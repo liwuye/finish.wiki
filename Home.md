@@ -16,6 +16,7 @@
 * 吴璧钦
 <br> qq：1282656881
 <br> email：1282656881@qq.com
+
 ***
 # Short description
 * 远程桌面监控系统
@@ -33,7 +34,7 @@
 [Product Backlog](https://github.com/liwuye/finish/wiki/Product--backlog)
 
 ***
-# Funcitional Requirements
+# Description of the Architecture
 ![](http://r.photo.store.qq.com/psb?/V12FKujN4Qy6RM/uEdewR8iYuKNGpRYHSRjr2rpngjVNJsV.dr3HppzWRI!/r/dHwBAAAAAAAA)
 
 ***
